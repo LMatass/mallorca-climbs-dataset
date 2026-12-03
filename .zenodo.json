@@ -1,0 +1,13 @@
+{
+    "upload_type": "dataset",
+    "title": "Mallorca climbs: measured road figures and 25 m gradient profiles",
+    "creators": [{ "name": "Mallorca Cycling Lab" }],
+    "description": "<p>Length, elevation gain, average and maximum gradients of Mallorca's best-known road cycling climbs (Sa Calobra, Puig Major, Coll de Femenia, Coll de sa Batalla, Coll d'Honor, Coll de sa Creueta, Randa), measured along the road from the Spanish National Geographic Institute's MDT05 5 m terrain model, plus a gradient profile for each climb sampled every 25 m.</p><p>Method: road geometry routed with BRouter (fastbike) from the foot of the climb to the top; elevation sampled every 25 m from IGN MDT05, 3-point smoothing, tunnels and bridges interpolated; climbing counted with 2 m hysteresis; max gradients are the steepest 100 m and 500 m windows. Each climb was checked against published climb databases; climbs not yet confirmed are listed as under review with empty figures.</p><p>Live version and per-climb pages: <a href=\"https://mallorcacyclinglab.com/en/climbs\">mallorcacyclinglab.com/en/climbs</a>.</p><p>Sources: elevation © Instituto Geográfico Nacional (MDT05), CC BY 4.0 scne.es; road geometry © OpenStreetMap contributors (ODbL) via BRouter.</p>",
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "keywords": ["cycling", "Mallorca", "climbs", "gradient", "elevation profile", "digital elevation model", "IGN MDT05", "open data"],
+    "related_identifiers": [
+        { "identifier": "https://mallorcacyclinglab.com/en/climbs", "relation": "isDocumentedBy", "resource_type": "publication-other" },
+        { "identifier": "https://mallorcacyclinglab.com/data/climbs.json", "relation": "isIdenticalTo", "resource_type": "dataset" }
+    ]
+}
